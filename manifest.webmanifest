@@ -1,0 +1,11 @@
+{
+  "name": "Raagi's Video Player",
+  "short_name": "Raagi Player",
+  "description": "A simple local video player",
+  "start_url": "./Raagis-videoplayer.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111317",
+  "theme_color": "#17191d",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
