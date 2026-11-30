@@ -1,8 +1,8 @@
 {
-  "name": "Raagi's Video Player",
-  "short_name": "Raagi Player",
+  "name": "Raagi's VideoPlayer",
+  "short_name": "RaagiPlayer",
   "description": "A simple local video player",
-  "start_url": "./Raagis-videoplayer.html",
+  "start_url": "./RaagiPlayer.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#111317",
