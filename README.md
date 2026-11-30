@@ -1,7 +1,7 @@
 # RaagiPlayer
 ### Raagi's Video Player
 
-https://beauterre.github.io/RaagiPlayer/
+https://beauterre.github.io/RaagiPlayer/RaagiPlayer.html
 A lightweight, browser-based video player built with HTML, CSS and vanilla JavaScript.
 
 Raagi's Video Player brings back the familiar simplicity of a desktop media player, without requiring additional software or browser extensions.
